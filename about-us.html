@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Bambus Technologies LLP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+ <link rel="icon" href="https://bambustechnologies.in/web/image/website/1/favicon?unique=a936cd5" type="image/x-icon">
+    <style>
+        :root {
+    --primary-green: #28a745;
+    --dark-bg: #1a1d21;
+    --light-grey: #f8f9fa;
+    --text-main: #333;
+    --white: #ffffff;
+}
+
+body { font-family: 'Inter', sans-serif; color: var(--text-main); margin: 0; line-height: 1.6; overflow-x: hidden; }
+
+/* Layout Utilities */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.section-padding { padding: 100px 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.bg-light { background: var(--light-grey); }
+.text-center { text-align: center; }
+
+/* Hero Section */
+.about-hero {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200') center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.about-hero .overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); }
+.hero-content { position: relative; z-index: 2; }
+.hero-content h1 span { color: var(--primary-green); }
+@media (max-width: 768px) {
+   .hero-content h1 {
+    font-size: 2rem !important;
+    padding-top: 70PX;
+   }
+}
+/* Intro & Stats */
+.intro-visual img { width: 100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+.accent-title { color: var(--primary-green); text-transform: uppercase; letter-spacing: 2px; font-size: 1rem; }
+.stats-mini { display: flex; gap: 30px; margin-top: 30px; }
+.stat-item strong { display: block; font-size: 2rem; color: var(--primary-green); }
+
+/* Mission/Vision Cards */
+.mv-card { background: white; padding: 50px; border-radius: 20px; text-align: center; transition: 0.3s; border: 1px solid #eee; }
+.mv-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+.icon-circle { width: 70px; height: 70px; background: #e8f5e9; color: var(--primary-green); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem; }
+
+/* Philosophy */
+.philosophy { background: var(--dark-bg); color: white; }
+.philosophy-icon { font-size: 4rem; color: var(--primary-green); margin-bottom: 20px; }
+.philosophy-content p { max-width: 800px; margin: 0 auto; font-size: 1.2rem; opacity: 0.9; }
+
+/* Timeline */
+.timeline { position: relative; padding: 40px 0; }
+.timeline::before { content: ''; position: absolute; left: 50%; width: 2px; height: 100%; background: #eee; }
+.timeline-item { width: 50%; padding: 20px; position: relative; }
+.timeline-dot { position: absolute; right: -6px; top: 25px; width: 12px; height: 12px; background: var(--primary-green); border-radius: 50%; }
+
+/* CTA */
+.cta-banner { background: var(--primary-green); color: white; padding: 80px 0; text-align: center; }
+.btn-green { display: inline-block; padding: 15px 40px; background: white; color: var(--primary-green); text-decoration: none; border-radius: 30px; font-weight: 600; margin-top: 20px; transition: 0.3s; }
+.btn-green:hover { background: var(--dark-bg); color: white; }
+
+/* Animations */
+.reveal { opacity: 0; transform: translateY(30px); transition: 0.8s ease-out; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .grid-2 { grid-template-columns: 1fr; gap: 40px; }
+    .timeline::before { left: 20px; }
+    .timeline-item { width: 100%; padding-left: 50px; }
+    .timeline-dot { left: 14px; }
+}
+    </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      <img src="https://bambustechnologies.in/web/image/website/1/logo/Bambus%20Technologies%20LLP?unique=a936cd5" alt="TechXplo" style="height: 30px;">
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about-us.html">About Us</a></li>
+
+      <li class="nav-item">
+        <a href="#">Our Services <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+        <div class="dropdown">
+          <a href="#">Software Development</a>
+          <a href="#">CRM & ERP</a>
+          <a href="#">Billing & POS Software</a>
+          <a href="#">Android App</a>
+          <a href="#">Digital Marketing</a>
+          <a href="#">Analytics & Power BI</a>
+          <a href="#">3D Rendering</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a href="#">Our Products <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+        <div class="dropdown">
+          <a href="#">HRMS App</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a href="#">Industries We Serve <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+        <div class="dropdown">
+          <a href="#">IT Software & Hardware</a>
+          <a href="#">Solar Energy Systems</a>
+          <a href="#">Footwear Shops</a>
+          <a href="#">Cleaning Services</a>
+        </div>
+      </li>
+      <li class="mobile-only"><a href="#" class="signin-link">Sign In</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="tel:+919894568371" class="phone-link">
+        <i class="fas fa-phone-alt"></i> <span>+91 9894568371</span>
+      </a>
+      <a href="#" class="btn-contact">Contact Us</a>
+    </div>
+  </nav>
+    <section class="about-hero">
+        <div class="overlay"></div>
+        <div class="hero-content reveal">
+            <h1 style="font-size: 3rem;">Empowering Businesses with <br><span>Smarter Technology Solutions</span></h1>
+            <p>Your partner in digital excellence and sustainable growth.</p>
+        </div>
+    </section>
+
+    <section class="section-padding intro-section">
+        <div class="container grid-2">
+            <div class="intro-visual reveal">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800" alt="About Bambus">
+            </div>
+            <div class="intro-text reveal" style="animation-delay: 0.2s;">
+                <h2 class="accent-title">About Us</h2>
+                <p>Bambus Technologies LLP is a forward-thinking technology firm dedicated to helping businesses navigate the complexities of the digital age. We specialize in creating integrated ecosystems that drive efficiency and innovation.</p>
+                <div class="stats-mini">
+                    <div class="stat-item"><strong>30+</strong><span>Members</span></div>
+                    <div class="stat-item"><strong>5+</strong><span>Partners</span></div>
+                    <div class="stat-item"><strong>700+</strong><span>Followers</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light">
+        <div class="container grid-2">
+            <div class="mv-card reveal">
+                <div class="icon-circle"><i class="fas fa-rocket"></i></div>
+                <h3>Our Mission</h3>
+                <p>To empower businesses with innovative technology that simplifies complex processes and fuels measurable growth.</p>
+            </div>
+            <div class="mv-card reveal" style="animation-delay: 0.2s;">
+                <div class="icon-circle"><i class="fas fa-eye"></i></div>
+                <h3>Our Vision</h3>
+                <p>To be the global leader in providing seamless ERP and digital transformation solutions that redefine industry standards.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding philosophy">
+        <div class="container text-center reveal">
+            <h2 class="section-title">Our Philosophy</h2>
+            <div class="philosophy-content">
+                <i class="fas fa-lightbulb philosophy-icon"></i>
+                <p>We believe technology should be an enabler, not a barrier. Our approach combines human-centric design with powerful automation to ensure your business stays ahead of the curve.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-white">
+        <h2 class="section-title text-center reveal">Our Journey</h2>
+        <div class="container timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2021</h4>
+                    <p>Foundation of Bambus Technologies LLP.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h4>2023</h4>
+                    <p>Expansion into Global ERP markets and custom SaaS solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner reveal">
+        <div class="container">
+            <h2>Let's Grow Together</h2>
+            <p>Join hands with us to build a future-ready enterprise.</p>
+            <a href="#" class="btn-green">Contact Us Today</a>
+        </div>
+    </section>
+      <footer class="footer-section">
+    <div class="footer-cta">
+      <h3>Ready to embark on a journey of digital transformation?</h3>
+      <p>Let's turn your vision into reality. Contact us today to set your brand on the path to digital excellence with us.</p>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">HRMS App</a></li>
+          <li><a href="#">Sign In</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Software Development</a></li>
+          <li><a href="#">CRM & ERP</a></li>
+          <li><a href="#">Billing & POS Software</a></li>
+          <li><a href="#">Android App</a></li>
+          <li><a href="#">Digital Marketing</a></li>
+          <li><a href="#">Analytics & Power BI</a></li>
+          <li><a href="#">3D Rendering</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="#">IT Software & Hardware</a></li>
+          <li><a href="#">Solar Energy Systems</a></li>
+          <li><a href="#">Footwear Shops</a></li>
+          <li><a href="#">Cleaning Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><i class="far fa-envelope"></i> info@bambustechnologies.in</li>
+          <li><i class="fas fa-phone"></i> +91 9894568371</li>
+          <li><i class="fab fa-whatsapp"></i> WhatsApp</li>
+          <li><i class="fab fa-linkedin"></i> LinkedIn</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bambus Technologies</h4>
+        <p style="font-size: 0.85rem; color: #aaa;">
+          <i class="fas fa-map-marker-alt"></i> Johannesburg, South Africa
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright © Bambus Technologies LLP. All Rights Reserved.</p>
+      <p class="crafted-text">Crafted with passion for performance and precision.</p>
+    </div>
+    <div class="mobile-sticky-bar">
+      <a href="tel:+919894568371" class="sticky-btn call-btn">
+        <i class="fas fa-phone-alt"></i>
+        <span>Call Now</span>
+      </a>
+      <a href="https://wa.me/919894568371" class="sticky-btn whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+    <a href="https://wa.me/919894568371" class="desktop-whatsapp-fab" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="tooltip-text">Chat with us</span>
+</a>
+  </footer>
+<script>
+    const observerOptions = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+  <script src="script.js"></script>
+</body>
+</html>
